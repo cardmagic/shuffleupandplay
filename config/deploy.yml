@@ -41,7 +41,7 @@ volumes:
 
 builder:
   arch: amd64
-  remote: ssh://<%= ENV.fetch("KAMAL_SSH_USER", "app") %>@<%= ENV.fetch("KAMAL_SERVER_HOST") %>
+  remote: <%= ENV.fetch("KAMAL_BUILDER") %>
   local: true
   cache:
     type: registry
