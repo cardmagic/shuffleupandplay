@@ -22,7 +22,7 @@
     "@sqlite.org/sqlite-wasm": "3.53.0-build1",
     "signal-polyfill": "^0.2.2",
     "solid-objects": "^0.14.3",
-    "ws": "^8.18.3"
+    "ws": "^8.23.2"
   },
   "devDependencies": {
     "@playwright/test": "^1.62.1",
